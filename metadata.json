@@ -1,0 +1,6 @@
+{
+  "name": "Project Management Dashboard",
+  "description": "A premium, minimalist project management SaaS dashboard featuring real-time task tracking, interactive analytics, recent activities, and search, built with React and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
